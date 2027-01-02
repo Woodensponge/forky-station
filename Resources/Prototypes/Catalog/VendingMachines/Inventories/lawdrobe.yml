@@ -23,5 +23,6 @@
     ClothingOuterRobesJudge: 1
     ClothingHeadHatPwig: 1
     # "Legally" obtained currency
-    SpaceCash100: 2
+    #SpaceCash100: 2 # Funky - Too much scrip (270,000)
+    Scrip100: 2 # Funky - Probably a reasonable amount of scrip.
     ToyFigurineLawyer: 1
